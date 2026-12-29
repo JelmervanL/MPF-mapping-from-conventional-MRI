@@ -1,6 +1,6 @@
 # Retrospective Macromolecular Pool Fraction Mapping from Conventional Clinical MRI
 
-This repository contains the implementation of the paper: **"Retrospective macromolecular pool fraction mapping from conventional clinical MRI: a physics-guided self-supervised deep learning framework"**.
+This repository contains the implementation of the paper: **"Retrospective macromolecular pool fraction mapping from conventional clinical MRI: a physics-guided self-supervised deep learning framework"**, available on [arXiv](https://arxiv.org/abs/2610.37213).
 
 It extends our earlier framework for T1, T2 and PD mapping from conventional MRI ([Quantitative-mapping-from-conventional-MRI](https://github.com/JelmervanL/Quantitative-mapping-from-conventional-MRI)).
 
